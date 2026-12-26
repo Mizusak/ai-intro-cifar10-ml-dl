@@ -1,0 +1,6 @@
+﻿exp_name,route,model,arch,params_count,epochs,best_epoch,augment,optimizer,scheduler,val_acc,test_acc,test_loss,macro_precision,macro_recall,macro_f1,train_time_s,infer_time_s
+Ablation_Full,深度学习 (CNN),Ablation_Full,improved,1148874,25,25,True,"SGD(lr=0.05, m=0.9, wd=0.0005)",CosineAnnealingLR,0.8962,0.892,0.3183,0.8915,0.892,0.8913,530.87,2.74
+Ablation_NoAug,深度学习 (CNN),Ablation_NoAug,improved,1148874,25,25,False,"SGD(lr=0.05, m=0.9, wd=0.0005)",CosineAnnealingLR,0.893,0.8857,0.3555,0.8855,0.8857,0.8852,415.74,2.37
+Ablation_NoBN,深度学习 (CNN),Ablation_NoBN,improved,1147978,25,22,True,"SGD(lr=0.05, m=0.9, wd=0.0005)",CosineAnnealingLR,0.8694,0.8532,0.4241,0.8527,0.8532,0.8522,533.66,2.05
+Ablation_NoDropout,深度学习 (CNN),Ablation_NoDropout,improved,1148874,25,23,True,"SGD(lr=0.05, m=0.9, wd=0.0005)",CosineAnnealingLR,0.9154,0.9029,0.3094,0.9027,0.9029,0.9027,528.39,2.27
+Ablation_Adam,深度学习 (CNN),Ablation_Adam,improved,1148874,25,21,True,"Adam(lr=0.001, wd=0.0001)",CosineAnnealingLR,0.89,0.8836,0.3444,0.8832,0.8836,0.883,533.12,2.09

@@ -1,0 +1,4 @@
+﻿exp_name,route,model,arch,params_count,epochs,best_epoch,augment,optimizer,scheduler,val_acc,test_acc,test_loss,macro_precision,macro_recall,macro_f1,train_time_s,infer_time_s
+BaselineCNN,深度学习 (CNN),BaselineCNN,baseline,620362,30,8,False,"Adam(lr=0.001, wd=0.0001)",None,0.7642,0.7584,0.7639,0.7596,0.7584,0.7574,263.5,1.4
+ImprovedCNN,深度学习 (CNN),ImprovedCNN,improved,1148874,40,40,True,"SGD(lr=0.05, m=0.9, wd=0.0005)",CosineAnnealingLR,0.9128,0.9079,0.2671,0.9075,0.9079,0.9075,754.59,2.03
+MiniResNet,深度学习 (CNN),MiniResNet,miniresnet,696618,50,49,True,"SGD(lr=0.05, m=0.9, wd=0.0005)",CosineAnnealingLR,0.9262,0.9161,0.2795,0.9162,0.9161,0.916,983.44,2.05

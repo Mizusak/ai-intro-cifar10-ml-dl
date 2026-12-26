@@ -1,0 +1,17 @@
+﻿route,model,config,val_acc,test_acc,macro_precision,macro_recall,macro_f1,train_time_s,infer_time_s
+深度学习 CNN,MiniResNet,"params=696,618, ep=50, aug=True",0.9262,0.9161,0.9162,0.9161,0.916,983.44,2.05
+深度学习 CNN,ImprovedCNN,"params=1,148,874, ep=40, aug=True",0.9128,0.9079,0.9075,0.9079,0.9075,754.59,2.03
+深度学习 CNN,BaselineCNN,"params=620,362, ep=30, aug=False",0.7642,0.7584,0.7596,0.7584,0.7574,263.5,1.4
+传统 ML,RBF-SVC (10k) (HOG+Scale),"C=3.0, gamma=scale",0.571,0.5668,0.5664,0.5668,0.5656,8.24,21.51
+传统 ML,RBF-SVC (10k) (HOG+PCA),"C=3.0, gamma=scale",0.569,0.5634,0.5629,0.5634,0.5622,4.32,9.34
+传统 ML,LinearSVC (HOG+Scale),C=0.01 (含标准化),0.5034,0.5125,0.5056,0.5125,0.5036,43.4,0.02
+传统 ML,RandomForest (HOG+PCA),"n=200, depth=24",0.4962,0.4965,0.4917,0.4965,0.4901,16.17,0.21
+传统 ML,KNN (HOG+PCA),"k=11, distance",0.507,0.4954,0.5591,0.4954,0.4885,0.0,1.87
+传统 ML,GaussianNB (HOG+PCA),默认参数,0.4918,0.4908,0.4968,0.4908,0.4898,0.03,0.06
+传统 ML,RBF-SVC (10k) (Raw+PCA),"C=3.0, gamma=scale",0.4808,0.4823,0.4813,0.4823,0.481,4.2,9.65
+传统 ML,RandomForest (Raw+PCA),"n=200, depth=24",0.4696,0.4729,0.4666,0.4729,0.4664,17.46,0.2
+传统 ML,LinearSVC (Raw+PCA),C=0.01,0.3906,0.3972,0.3879,0.3972,0.3834,19.4,0.01
+传统 ML,KNN (Raw+PCA),"k=5, distance",0.3918,0.3873,0.452,0.3873,0.3835,0.01,1.55
+传统 ML,DecisionTree (HOG+PCA),max_depth=8,0.3402,0.345,0.3434,0.345,0.3376,3.63,0.0
+传统 ML,GaussianNB (Raw+PCA),默认参数,0.3244,0.3239,0.3454,0.3239,0.3137,0.03,0.06
+传统 ML,DecisionTree (Raw+PCA),max_depth=12,0.3078,0.3089,0.3083,0.3089,0.3067,5.44,0.0

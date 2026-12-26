@@ -1,0 +1,9 @@
+{
+  "python_version": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "torch_version": "2.11.0+cu128",
+  "cuda_available": true,
+  "cuda_version": "12.8",
+  "device_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cpu_count": 16
+}

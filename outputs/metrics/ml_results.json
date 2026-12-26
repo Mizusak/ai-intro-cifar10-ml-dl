@@ -1,0 +1,350 @@
+{
+  "feature_meta": {
+    "raw_dim": 3072,
+    "raw_pca_dim": 128,
+    "raw_pca_explained_var": 0.9164,
+    "hog_dim": 324,
+    "hog_pca_dim": 128,
+    "hog_pca_explained_var": 0.9628,
+    "svm_subset_size": 10000
+  },
+  "results": [
+    {
+      "route": "传统机器学习",
+      "model": "GaussianNB",
+      "feature": "Raw+PCA",
+      "params": "默认参数",
+      "train_samples": 45000,
+      "val_acc": 0.3244,
+      "test_acc": 0.3239,
+      "macro_precision": 0.3454,
+      "macro_recall": 0.3239,
+      "macro_f1": 0.3137,
+      "train_time_s": 0.03,
+      "infer_time_s": 0.06
+    },
+    {
+      "route": "传统机器学习",
+      "model": "GaussianNB",
+      "feature": "HOG+PCA",
+      "params": "默认参数",
+      "train_samples": 45000,
+      "val_acc": 0.4918,
+      "test_acc": 0.4908,
+      "macro_precision": 0.4968,
+      "macro_recall": 0.4908,
+      "macro_f1": 0.4898,
+      "train_time_s": 0.03,
+      "infer_time_s": 0.06
+    },
+    {
+      "route": "传统机器学习",
+      "model": "DecisionTree",
+      "feature": "HOG+PCA",
+      "params": "max_depth=8",
+      "train_samples": 45000,
+      "val_acc": 0.3402,
+      "test_acc": 0.345,
+      "macro_precision": 0.3434,
+      "macro_recall": 0.345,
+      "macro_f1": 0.3376,
+      "train_time_s": 3.63,
+      "infer_time_s": 0.0
+    },
+    {
+      "route": "传统机器学习",
+      "model": "DecisionTree",
+      "feature": "Raw+PCA",
+      "params": "max_depth=12",
+      "train_samples": 45000,
+      "val_acc": 0.3078,
+      "test_acc": 0.3089,
+      "macro_precision": 0.3083,
+      "macro_recall": 0.3089,
+      "macro_f1": 0.3067,
+      "train_time_s": 5.44,
+      "infer_time_s": 0.0
+    },
+    {
+      "route": "传统机器学习",
+      "model": "KNN",
+      "feature": "Raw+PCA",
+      "params": "k=5, distance",
+      "train_samples": 45000,
+      "val_acc": 0.3918,
+      "test_acc": 0.3873,
+      "macro_precision": 0.452,
+      "macro_recall": 0.3873,
+      "macro_f1": 0.3835,
+      "train_time_s": 0.01,
+      "infer_time_s": 1.55
+    },
+    {
+      "route": "传统机器学习",
+      "model": "KNN",
+      "feature": "HOG+PCA",
+      "params": "k=11, distance",
+      "train_samples": 45000,
+      "val_acc": 0.507,
+      "test_acc": 0.4954,
+      "macro_precision": 0.5591,
+      "macro_recall": 0.4954,
+      "macro_f1": 0.4885,
+      "train_time_s": 0.0,
+      "infer_time_s": 1.87
+    },
+    {
+      "route": "传统机器学习",
+      "model": "RandomForest",
+      "feature": "Raw+PCA",
+      "params": "n=200, depth=24",
+      "train_samples": 45000,
+      "val_acc": 0.4696,
+      "test_acc": 0.4729,
+      "macro_precision": 0.4666,
+      "macro_recall": 0.4729,
+      "macro_f1": 0.4664,
+      "train_time_s": 17.46,
+      "infer_time_s": 0.2
+    },
+    {
+      "route": "传统机器学习",
+      "model": "RandomForest",
+      "feature": "HOG+PCA",
+      "params": "n=200, depth=24",
+      "train_samples": 45000,
+      "val_acc": 0.4962,
+      "test_acc": 0.4965,
+      "macro_precision": 0.4917,
+      "macro_recall": 0.4965,
+      "macro_f1": 0.4901,
+      "train_time_s": 16.17,
+      "infer_time_s": 0.21
+    },
+    {
+      "route": "传统机器学习",
+      "model": "LinearSVC",
+      "feature": "Raw+PCA",
+      "params": "C=0.01",
+      "train_samples": 45000,
+      "val_acc": 0.3906,
+      "test_acc": 0.3972,
+      "macro_precision": 0.3879,
+      "macro_recall": 0.3972,
+      "macro_f1": 0.3834,
+      "train_time_s": 19.4,
+      "infer_time_s": 0.01
+    },
+    {
+      "route": "传统机器学习",
+      "model": "LinearSVC",
+      "feature": "HOG+Scale",
+      "params": "C=0.01 (含标准化)",
+      "train_samples": 45000,
+      "val_acc": 0.5034,
+      "test_acc": 0.5125,
+      "macro_precision": 0.5056,
+      "macro_recall": 0.5125,
+      "macro_f1": 0.5036,
+      "train_time_s": 43.4,
+      "infer_time_s": 0.02
+    },
+    {
+      "route": "传统机器学习",
+      "model": "RBF-SVC (10k)",
+      "feature": "Raw+PCA",
+      "params": "C=3.0, gamma=scale",
+      "train_samples": 10000,
+      "val_acc": 0.4808,
+      "test_acc": 0.4823,
+      "macro_precision": 0.4813,
+      "macro_recall": 0.4823,
+      "macro_f1": 0.481,
+      "train_time_s": 4.2,
+      "infer_time_s": 9.65
+    },
+    {
+      "route": "传统机器学习",
+      "model": "RBF-SVC (10k)",
+      "feature": "HOG+PCA",
+      "params": "C=3.0, gamma=scale",
+      "train_samples": 10000,
+      "val_acc": 0.569,
+      "test_acc": 0.5634,
+      "macro_precision": 0.5629,
+      "macro_recall": 0.5634,
+      "macro_f1": 0.5622,
+      "train_time_s": 4.32,
+      "infer_time_s": 9.34
+    },
+    {
+      "route": "传统机器学习",
+      "model": "RBF-SVC (10k)",
+      "feature": "HOG+Scale",
+      "params": "C=3.0, gamma=scale",
+      "train_samples": 10000,
+      "val_acc": 0.571,
+      "test_acc": 0.5668,
+      "macro_precision": 0.5664,
+      "macro_recall": 0.5668,
+      "macro_f1": 0.5656,
+      "train_time_s": 8.24,
+      "infer_time_s": 21.51
+    }
+  ],
+  "sweeps": {
+    "knn_raw_pca": [
+      {
+        "k": 1,
+        "val_acc": 0.3838,
+        "test_acc": 0.3754
+      },
+      {
+        "k": 3,
+        "val_acc": 0.39,
+        "test_acc": 0.3817
+      },
+      {
+        "k": 5,
+        "val_acc": 0.3918,
+        "test_acc": 0.3873
+      },
+      {
+        "k": 7,
+        "val_acc": 0.391,
+        "test_acc": 0.388
+      },
+      {
+        "k": 11,
+        "val_acc": 0.3914,
+        "test_acc": 0.3908
+      },
+      {
+        "k": 15,
+        "val_acc": 0.3836,
+        "test_acc": 0.3855
+      }
+    ],
+    "knn_hog_pca": [
+      {
+        "k": 1,
+        "val_acc": 0.4546,
+        "test_acc": 0.4598
+      },
+      {
+        "k": 3,
+        "val_acc": 0.4778,
+        "test_acc": 0.479
+      },
+      {
+        "k": 5,
+        "val_acc": 0.4946,
+        "test_acc": 0.4877
+      },
+      {
+        "k": 7,
+        "val_acc": 0.4958,
+        "test_acc": 0.4939
+      },
+      {
+        "k": 11,
+        "val_acc": 0.507,
+        "test_acc": 0.4954
+      },
+      {
+        "k": 15,
+        "val_acc": 0.504,
+        "test_acc": 0.4985
+      }
+    ],
+    "dt_hog_pca": [
+      {
+        "max_depth": "8",
+        "val_acc": 0.3402,
+        "test_acc": 0.345
+      },
+      {
+        "max_depth": "12",
+        "val_acc": 0.3322,
+        "test_acc": 0.3374
+      },
+      {
+        "max_depth": "16",
+        "val_acc": 0.3022,
+        "test_acc": 0.304
+      },
+      {
+        "max_depth": "20",
+        "val_acc": 0.2954,
+        "test_acc": 0.2895
+      },
+      {
+        "max_depth": "None",
+        "val_acc": 0.2892,
+        "test_acc": 0.2834
+      }
+    ],
+    "svm_rbf_hog_pca_c": [
+      {
+        "C": 0.5,
+        "val_acc": 0.5456,
+        "test_acc": 0.5452
+      },
+      {
+        "C": 1.0,
+        "val_acc": 0.5578,
+        "test_acc": 0.5602
+      },
+      {
+        "C": 3.0,
+        "val_acc": 0.569,
+        "test_acc": 0.5634
+      },
+      {
+        "C": 10.0,
+        "val_acc": 0.566,
+        "test_acc": 0.5603
+      }
+    ],
+    "scaler_ablation": [
+      {
+        "model": "LinearSVC (HOG)",
+        "scaling": "无 StandardScaler",
+        "val_acc": 0.4918,
+        "test_acc": 0.4996
+      },
+      {
+        "model": "LinearSVC (HOG)",
+        "scaling": "含 StandardScaler",
+        "val_acc": 0.5034,
+        "test_acc": 0.5125
+      },
+      {
+        "model": "LinearSVC (10k Raw)",
+        "scaling": "无 StandardScaler",
+        "val_acc": 0.3738,
+        "test_acc": 0.3717
+      },
+      {
+        "model": "LinearSVC (10k Raw)",
+        "scaling": "含 StandardScaler",
+        "val_acc": 0.329,
+        "test_acc": 0.3223
+      }
+    ]
+  },
+  "best_model": {
+    "route": "传统机器学习",
+    "model": "RBF-SVC (10k)",
+    "feature": "HOG+Scale",
+    "params": "C=3.0, gamma=scale",
+    "train_samples": 10000,
+    "val_acc": 0.571,
+    "test_acc": 0.5668,
+    "macro_precision": 0.5664,
+    "macro_recall": 0.5668,
+    "macro_f1": 0.5656,
+    "train_time_s": 8.24,
+    "infer_time_s": 21.51
+  }
+}
