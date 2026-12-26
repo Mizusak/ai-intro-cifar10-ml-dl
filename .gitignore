@@ -1,0 +1,35 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Datasets and large model checkpoints (re-generated via scripts)
+data/
+outputs/checkpoints/
+*.pt
+*.pth
+*.bin
+
+# Packaged submission zips (generated locally)
+submission_package/
+*.zip
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Original local task book (kept locally only)
+人工智能导论作业-机器学习与深度学习实践任务书.docx
+
+# Temporary files & caches
+.cache/
+*.log
+*.tmp
+~$*.docx

@@ -1,0 +1,22 @@
+# 核心科学计算与传统机器学习
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.2
+scikit-learn==1.9.1
+scikit-image==0.26.0
+
+# 深度学习（建议单独通过 PyTorch CUDA 12.8 源安装：
+#   uv pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128 ）
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+
+# 图像处理、可视化与进度条
+pillow==13.0.0
+matplotlib==3.11.2
+seaborn==0.13.2
+tqdm==4.70.2
+
+# 文档报告与配置
+python-docx==1.2.0
+lxml==6.2.1
+pyyaml==6.0.5
